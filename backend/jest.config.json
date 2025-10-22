@@ -1,0 +1,21 @@
+{
+  "testEnvironment": "node",
+  "transform": {
+    "^.+\\.jsx?$": ["babel-jest", { "rootMode": "upward" }]
+  },
+  "testMatch": ["**/tests/**/*.test.js"],
+  "moduleFileExtensions": ["js", "json", "jsx", "node"],
+  "moduleNameMapper": {
+    "^@/(.*)$": "<rootDir>/src/$1"
+  },
+  "transformIgnorePatterns": [
+    "node_modules/(?!(@babel/runtime)/)"
+  ],
+  "setupFilesAfterEnv": ["./tests/setupTests.js"],
+  "testTimeout": 10000,
+  "verbose": true,
+  "forceExit": true,
+  "clearMocks": true,
+  "resetMocks": true,
+  "restoreMocks": true
+}
